@@ -1,6 +1,6 @@
 module github.com/pwood/fdbexplorer
 
-go 1.23
+go 1.25.0
 
 require (
 	github.com/apple/foundationdb/bindings/go v0.0.0-20231214235113-ca50d27df02b
@@ -16,6 +16,5 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	golang.org/x/sys v0.25.0 // indirect
 	golang.org/x/term v0.24.0 // indirect
-	golang.org/x/text v0.18.0 // indirect
-	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
